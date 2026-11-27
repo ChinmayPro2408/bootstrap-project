@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Tell ChaleChalo about the trip you have in mind.">
+    <title>Let’s talk travel — ChaleChalo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="subpage">
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="brand-mark">✳</span> chale<span>chalo</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link nav-cta" href="#trip-form">Plan a trip <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="contact-main">
+      <section class="contact-layout">
+        <div class="contact-visual">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1400&q=85" alt="A small boat on a calm turquoise alpine lake">
+          <div class="contact-visual-shade"></div>
+          <div class="contact-visual-copy"><p class="eyebrow"><span></span> YOUR NEXT CHAPTER</p><h1>Tell us what<br>you’re <em>dreaming of.</em></h1><p>We’ll help turn those daydreams into a trip worth remembering.</p><div class="handwritten-note">Good trips start with hello <span aria-hidden="true">↗</span></div></div>
+        </div>
+        <div class="contact-form-side">
+          <div class="contact-form-wrap">
+            <p class="eyebrow eyebrow-dark">LET’S MAKE A PLAN</p>
+            <h2>Say <em>hello.</em></h2>
+            <p class="form-intro">Share a little about the adventure you have in mind. We’ll take it from there.</p>
+            <form id="trip-form" action="mailto:hello@chalechalo.com" method="post" enctype="text/plain">
+              <div class="mb-3"><label for="fullName" class="form-label">Your name</label><input class="form-control" type="text" id="fullName" name="name" placeholder="What should we call you?" autocomplete="name" required></div>
+              <div class="mb-3"><label for="email" class="form-label">Email address</label><input class="form-control" type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required></div>
+              <div class="mb-3"><label for="destination" class="form-label">Where are you dreaming of?</label><select class="form-select" id="destination" name="destination" required><option value="" selected disabled>Choose a destination</option><option>Maldives</option><option>Dubai</option><option>Iceland</option><option>Somewhere else</option></select></div>
+              <div class="mb-4"><label for="message" class="form-label">A few more details <span class="optional">(optional)</span></label><textarea class="form-control" id="message" name="message" rows="4" placeholder="Travel dates, who's coming, or just the feeling you're after..."></textarea></div>
+              <button class="button button-dark w-100" type="submit">Send your note <span aria-hidden="true">→</span></button>
+              <p class="form-footnote">No pressure, no cookie-cutter trips. Just a good place to start.</p>
+            </form>
+            <div class="contact-direct"><span>Rather write directly?</span><a href="mailto:hello@chalechalo.com">hello@chalechalo.com</a></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2"><a class="footer-brand" href="index.html">✳ chalechalo</a><p>Go a little further. Come back a little different.</p><small>© 2026 ChaleChalo</small></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  </body>
+</html>
